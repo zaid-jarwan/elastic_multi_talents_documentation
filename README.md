@@ -1,4 +1,4 @@
-# Elastic Multi-Tenant SIEM
+# Elastic Multi-Tenant SIEM Documentation
 ### Centralized security operations for an MSSP
 
 This project documents the evolution of a hands-on Elastic SIEM lab into a centrally managed, multi-company security-monitoring platform. The design combines a shared Elasticsearch cluster, company-specific Kibana spaces and data namespaces, a central Fleet Server, and an MSSP administration console.
