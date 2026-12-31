@@ -110,13 +110,9 @@ Do not apply the original lab's rule counts or test totals to the current releas
 
 ### MSSP console
 
-![MSSP console activity view](screenshots/mssp.png)
-
 User-supplied lab capture showing the company selector and console activity interface. The visible banner identifies deployment candidate 0.2.2, and an Unauthorized message is present. This image documents the interface at capture time; it does not demonstrate successful authorization for every operation or the latest release being deployed.
 
 ### Kibana space selector
-
-![Kibana space selector](screenshots/space_selector.png)
 
 User-supplied capture showing Default and two test-company spaces. The account used is not established by this image. Seeing multiple spaces does not demonstrate customer isolation; negative tests using actual customer accounts are required. Both captures show a browser trust warning, so browser certificate trust was not demonstrated in these sessions.
 
